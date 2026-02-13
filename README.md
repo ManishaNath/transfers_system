@@ -1,6 +1,6 @@
 # Internal Transfers System
 
-A production-ready financial transaction system built with Go and PostgreSQL. This application provides HTTP endpoints for managing accounts and processing secure internal fund transfers.
+A financial transaction system built with Go and PostgreSQL. This application provides HTTP endpoints for managing accounts and processing secure internal fund transfers.
 
 ## Features
 
@@ -367,33 +367,6 @@ Monitor these key metrics:
 
 The application logs all operations with timestamps for monitoring.
 
-## Troubleshooting
-
-### Connection to Database Failed
-
-```
-Error: failed to connect to database
-```
-
-**Solution**: Ensure PostgreSQL is running and credentials are correct:
-```bash
-psql -h localhost -U postgres -d transfers
-```
-
-### Port Already in Use
-
-```
-Error: listen tcp :8080: bind: address already in use
-```
-
-**Solution**: Use a different port:
-```bash
-PORT=8081 ./bin/transfers-system
-```
-
-### Schema Initialization Failed
-
-The schema is automatically created on application startup. If initialization fails, check PostgreSQL logs and ensure the database user has DDL permissions.
 
 ## Future Enhancements
 
@@ -407,10 +380,5 @@ The schema is automatically created on application startup. If initialization fa
 - [ ] Scheduled transfers
 - [ ] Transaction reversal capability
 
-## License
 
-This project is proprietary software. All rights reserved.
 
-## Contact
-
-For questions or issues, please contact the development team.
